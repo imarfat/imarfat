@@ -1,6 +1,6 @@
 # About Me
 
-MSc student in **Automation and Robotics** at FER, Zagreb, where I also got my BSc in Computer Science (they let me back in). I also play chess recreationally, which got slightly out of hand in 2022 when I won the European Amateur Chess Championship (U1700, before anyone gets too impressed).
+MSc student in **Automation and Robotics** at FER, Zagreb, where I also got my BSc in Computer Science (they let me back in). Also a chess player. Things got slightly out of hand when I won the 2022 European Amateur Chess Championship (U1700 though, relax).
 
 Currently developing **BenchmarkMe**, an app for measuring cognitive performance, and working on getting multiple robots from point A to point B without them developing interpersonal conflicts. Occasionally building Chrome extensions to solve problems that could probably be resolved with a little self-discipline.
 
