@@ -1,4 +1,4 @@
-<h1 align="center">Ivan Marfat</h1>
+<h3 align="center">Ivan Marfat</h3>
 
 <p align="center">
   MSc Automation and Robotics · FER, University of Zagreb
@@ -12,8 +12,6 @@
   <a href="https://mujoco.org/"><img src="https://img.shields.io/badge/MuJoCo-0077B6?style=flat" alt="MuJoCo"></a>
   <a href="https://gazebosim.org/"><img src="https://img.shields.io/badge/Gazebo-E59400?style=flat" alt="Gazebo"></a>
 </p>
-
----
 
 ## About Me
 
